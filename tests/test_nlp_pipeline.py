@@ -2,7 +2,6 @@ import unittest
 import os
 import sys
 
-# Ensure root directory is on path
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if BASE_DIR not in sys.path:
     sys.path.append(BASE_DIR)
@@ -13,7 +12,6 @@ from nlp_engine.matcher import JobMatcher
 from nlp_engine.recommender import JobRecommender
 
 class TestNLPPipeline(unittest.TestCase):
-    
     def setUp(self):
         self.extractor = ResumeEntityExtractor()
         self.matcher = JobMatcher()
@@ -76,7 +74,6 @@ class TestNLPPipeline(unittest.TestCase):
         parsed = self.extractor.parse(self.sample_resume)
         results = self.recommender.evaluate_all_jobs(self.sample_resume, parsed["skills"])
         self.assertTrue(len(results) > 0)
-        # Highest match should logically be Data Scientist / NLP
         top_job = results[0]
         self.assertIn("Data Scientist", top_job["job_title"])
         self.assertGreater(top_job["ats_match_score"], 40.0)

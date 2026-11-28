@@ -2,7 +2,6 @@ import re
 import string
 from typing import List, Set
 
-# Comprehensive built-in stopwords list to ensure offline reliability
 DEFAULT_STOPWORDS: Set[str] = {
     "a", "about", "above", "after", "again", "against", "all", "am", "an", "and", "any", "are",
     "aren't", "as", "at", "be", "because", "been", "before", "being", "below", "between", "both",
@@ -24,41 +23,23 @@ DEFAULT_STOPWORDS: Set[str] = {
 }
 
 def clean_text(text: str) -> str:
-    """
-    Cleans raw text by removing URLs, special characters, and extraneous whitespace.
-    Preserves skill characters like '+', '#', and '-' (e.g., C++, C#, CI/CD, Node.js).
-    """
     if not text:
         return ""
-
-    # Replace newlines and tabs with spaces
     cleaned = re.sub(r'[\r\n\t]+', ' ', text)
-    
-    # Remove URLs
     cleaned = re.sub(r'http\S+|www\.\S+', ' ', cleaned)
-    
-    # Remove excessive spaces
     cleaned = re.sub(r'\s+', ' ', cleaned).strip()
     return cleaned
 
 def tokenize_and_lemmatize(text: str, remove_stop_words: bool = True) -> List[str]:
-    """
-    Tokenizes text, strips punctuation, applies case-folding, and removes stopwords.
-    """
     cleaned = clean_text(text).lower()
-    
-    # Tokenize preserving technical characters like c++, c#, .net
-    # Match words, or phrases with +, #, ., /
     token_pattern = re.compile(r'\b[a-z0-9]+(?:\.[a-z0-9]+)*(?:[\+#]+)?\b', re.IGNORECASE)
     tokens = token_pattern.findall(cleaned)
     
-    # Optional NLTK lemmatization if available
     try:
         from nltk.stem import WordNetLemmatizer
         lemmatizer = WordNetLemmatizer()
         tokens = [lemmatizer.lemmatize(t) for t in tokens]
     except Exception:
-        # Fallback simple suffix stripping if WordNet data not downloaded
         pass
 
     if remove_stop_words:
@@ -67,8 +48,5 @@ def tokenize_and_lemmatize(text: str, remove_stop_words: bool = True) -> List[st
     return tokens
 
 def preprocess_for_vectorization(text: str) -> str:
-    """
-    Preprocesses text for TF-IDF Vectorizer by returning cleaned space-separated tokens.
-    """
     tokens = tokenize_and_lemmatize(text, remove_stop_words=True)
     return " ".join(tokens)

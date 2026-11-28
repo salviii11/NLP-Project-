@@ -11,10 +11,6 @@ except ImportError:
 
 
 class PurePythonTfidfEngine:
-    """
-    Pure-Python mathematical implementation of TF-IDF and Cosine Similarity.
-    Matches Scikit-Learn TfidfVectorizer with smooth_idf=True and L2 normalization.
-    """
     @staticmethod
     def _extract_ngrams(tokens: List[str]) -> List[str]:
         ngrams = list(tokens)
@@ -32,17 +28,14 @@ class PurePythonTfidfEngine:
 
         vocab = sorted(list(set(terms1).union(set(terms2))))
         
-        # Document frequencies across the 2 documents
         N = 2
         df = {}
         for term in vocab:
             count = (1 if term in terms1 else 0) + (1 if term in terms2 else 0)
             df[term] = count
 
-        # Smooth IDF: ln((1 + N) / (1 + df)) + 1
         idf = {term: math.log((1 + N) / (1 + df[term])) + 1.0 for term in vocab}
 
-        # Raw Term Frequencies
         def get_tfidf_vector(terms):
             tf = {}
             for t in terms:
@@ -51,11 +44,9 @@ class PurePythonTfidfEngine:
             vec = []
             for term in vocab:
                 term_tf = tf.get(term, 0)
-                # sublinear tf scaling: 1 + log(tf) if tf > 0 else 0
                 scaled_tf = (1.0 + math.log(term_tf)) if term_tf > 0 else 0.0
                 vec.append(scaled_tf * idf[term])
             
-            # L2 normalization
             norm = math.sqrt(sum(x * x for x in vec))
             if norm > 0:
                 vec = [x / norm for x in vec]
@@ -64,17 +55,11 @@ class PurePythonTfidfEngine:
         vec1 = get_tfidf_vector(terms1)
         vec2 = get_tfidf_vector(terms2)
 
-        # Cosine similarity = dot product of L2-normalized vectors
         dot_product = sum(a * b for a, b in zip(vec1, vec2))
         return max(0.0, min(1.0, dot_product))
 
 
 class JobMatcher:
-    """
-    Computes semantic similarity and skill gap between candidate resume and job descriptions.
-    Uses TF-IDF Vectorization, Cosine Similarity, and Set-Theoretic Skill Coverage.
-    """
-
     def __init__(self):
         if SKLEARN_AVAILABLE:
             self.vectorizer = TfidfVectorizer(
@@ -86,9 +71,6 @@ class JobMatcher:
             self.vectorizer = None
 
     def calculate_cosine_similarity(self, resume_text: str, job_text: str) -> float:
-        """
-        Calculates cosine similarity between preprocessed resume and job description.
-        """
         clean_resume = preprocess_for_vectorization(resume_text)
         clean_job = preprocess_for_vectorization(job_text)
 
@@ -103,7 +85,6 @@ class JobMatcher:
             except Exception:
                 pass
 
-        # Pure Python fallback
         tokens1 = clean_resume.split()
         tokens2 = clean_job.split()
         return PurePythonTfidfEngine.compute_similarity(tokens1, tokens2)
@@ -114,9 +95,6 @@ class JobMatcher:
         required_skills: List[str],
         preferred_skills: List[str]
     ) -> Dict[str, Any]:
-        """
-        Performs detailed set-based skill gap detection.
-        """
         cand_set = {s.lower() for s in candidate_skills}
         req_set = {s.lower() for s in required_skills}
         pref_set = {s.lower() for s in preferred_skills}
@@ -130,7 +108,6 @@ class JobMatcher:
 
         all_matched = sorted(list(cand_set.intersection(all_job_skills)))
 
-        # Ratios
         req_ratio = len(matched_required) / len(req_set) if req_set else 1.0
         pref_ratio = len(matched_preferred) / len(pref_set) if pref_set else 1.0
         total_coverage = len(all_matched) / len(all_job_skills) if all_job_skills else 1.0
@@ -152,32 +129,19 @@ class JobMatcher:
         candidate_skills: List[str],
         job: Dict[str, Any]
     ) -> Dict[str, Any]:
-        """
-        Calculates a comprehensive ATS score combining:
-        - TF-IDF Cosine Similarity (Context & terminology match)
-        - Required Skills Coverage (Essential requirement)
-        - Preferred Skills Coverage (Bonus qualification)
-        """
         job_description = job.get("description", "")
         required_skills = job.get("required_skills", [])
         preferred_skills = job.get("preferred_skills", [])
 
-        # 1. Cosine Similarity (0 to 1)
         cosine_sim = self.calculate_cosine_similarity(resume_text, job_description)
-
-        # 2. Skill Gap Analysis
         gap_analysis = self.analyze_skill_gap(candidate_skills, required_skills, preferred_skills)
 
         req_score = gap_analysis["required_match_percentage"] / 100.0
         pref_score = gap_analysis["preferred_match_percentage"] / 100.0
 
-        # Weighted ATS formula: 40% Cosine Similarity + 45% Required Skills + 15% Preferred Skills
         raw_ats_score = (0.40 * cosine_sim) + (0.45 * req_score) + (0.15 * pref_score)
-        
-        # Scale to 0-100%
         ats_percentage = round(min(100.0, max(0.0, raw_ats_score * 100)), 1)
 
-        # Readiness classification
         if ats_percentage >= 70:
             readiness_label = "Strong Match (Ready to Apply)"
             readiness_color = "green"

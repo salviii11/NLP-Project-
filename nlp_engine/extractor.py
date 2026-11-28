@@ -3,20 +3,14 @@ import io
 from typing import Union, BinaryIO
 
 def extract_text_from_pdf(file_source: Union[str, BinaryIO, bytes]) -> str:
-    """
-    Extracts text from a PDF file using PyMuPDF (fitz) or PyPDF2 fallback.
-    Supports either a file path, BytesIO stream, or raw bytes.
-    """
     text_content = []
-    
     try:
-        import fitz  # PyMuPDF
+        import fitz
         if isinstance(file_source, (str, os.PathLike)):
             doc = fitz.open(file_source)
         elif isinstance(file_source, bytes):
             doc = fitz.open(stream=file_source, filetype="pdf")
         else:
-            # BytesIO or file-like
             file_bytes = file_source.read()
             if hasattr(file_source, "seek"):
                 file_source.seek(0)
@@ -28,7 +22,6 @@ def extract_text_from_pdf(file_source: Union[str, BinaryIO, bytes]) -> str:
         doc.close()
         return "\n".join(text_content).strip()
     except Exception as e:
-        # Fallback to PyPDF2 or pypdf if available
         try:
             import pypdf
             reader = pypdf.PdfReader(file_source)
@@ -41,9 +34,6 @@ def extract_text_from_pdf(file_source: Union[str, BinaryIO, bytes]) -> str:
             raise RuntimeError(f"Failed to extract text from PDF: {str(e)}")
 
 def extract_text_from_docx(file_source: Union[str, BinaryIO, bytes]) -> str:
-    """
-    Extracts text from a DOCX file using python-docx.
-    """
     try:
         import docx
         if isinstance(file_source, bytes):
@@ -65,9 +55,6 @@ def extract_text_from_docx(file_source: Union[str, BinaryIO, bytes]) -> str:
         raise RuntimeError(f"Failed to extract text from DOCX: {str(e)}")
 
 def extract_text_from_file(file_source: Union[str, BinaryIO, bytes], filename: str = "") -> str:
-    """
-    Detects file type and extracts raw text accordingly.
-    """
     if isinstance(file_source, str) and not filename:
         filename = file_source
 
@@ -78,7 +65,6 @@ def extract_text_from_file(file_source: Union[str, BinaryIO, bytes], filename: s
     elif ext in [".docx", ".doc"]:
         return extract_text_from_docx(file_source)
     else:
-        # Treat as plain text
         if isinstance(file_source, (str, os.PathLike)) and os.path.exists(file_source):
             with open(file_source, "r", encoding="utf-8", errors="ignore") as f:
                 return f.read().strip()
