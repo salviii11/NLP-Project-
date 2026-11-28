@@ -1,0 +1,37 @@
+PRIYA SHARMA
+Email: priya.sharma.dev@gmail.com | Phone: +91-9876543210 | LinkedIn: linkedin.com/in/priyasharma-dev
+Location: Bengaluru, India | Portfolio: priyasharma.dev | GitHub: github.com/priyasharma
+
+PROFESSIONAL SUMMARY
+Dynamic and detail-oriented Full Stack Web Developer with 2.5+ years of hands-on experience architecting scalable web applications. Proficient in frontend technologies including React, JavaScript (ES6+), TypeScript, HTML5, and Tailwind CSS, coupled with robust backend microservices using Node.js, Express, and PostgreSQL. Proven ability to integrate secure REST APIs, manage cloud deployments on AWS, and deliver intuitive user experiences in fast-paced Agile environments.
+
+TECHNICAL SKILLS
+• Frontend: React, JavaScript, TypeScript, HTML, HTML5, CSS, CSS3, Tailwind, Bootstrap, Next.js
+• Backend: Node.js, Express, Python, Django, REST API, GraphQL, Web Sockets
+• Databases: PostgreSQL, MySQL, MongoDB, Redis
+• Cloud & DevOps: Docker, AWS (S3, Lambda, CloudFront), Git, GitHub, CI/CD, Linux
+• Methodologies & Tools: Agile, Scrum, Jira, Postman, Jest, Unit Testing
+
+WORK EXPERIENCE
+Full Stack Developer | TechSprint Software Systems, Bengaluru
+January 2023 – Present
+• Architected and developed a full-stack SaaS platform using React, Node.js, Express, and PostgreSQL serving 50,000+ monthly active users.
+• Implemented responsive and mobile-first user interfaces using Tailwind CSS and React state management, increasing user retention by 22%.
+• Engineered secure authentication workflows utilizing JWT tokens and bcrypt encryption.
+• Containerized client and server microservices using Docker and automated CI/CD deployment pipelines using GitHub Actions.
+
+Frontend Engineer Intern | CloudVibe Technologies, Pune
+June 2022 – December 2022
+• Developed modular React UI components and integrated RESTful backend services using Axios and modern asynchronous JavaScript.
+• Improved frontend web performance scores by 35% through image optimization, code splitting, and lazy loading.
+• Participated in daily standups and sprint planning sessions adhering to Agile principles.
+
+PROJECTS
+• DevConnect - Developer Collaboration Portal: Full-stack platform built with React, Node.js, Express, and MongoDB featuring real-time chat via WebSockets and GitHub OAuth integration.
+• TaskFlow - Kanban Project Tracker: Lightweight task management web app using TypeScript, Next.js, Tailwind CSS, and Supabase.
+
+EDUCATION
+Bachelor of Technology in Information Technology
+National Institute of Technology (NIT), Surathkal (2018 – 2022)
+• Cumulative GPA: 8.7 / 10.0
+• Relevant Coursework: Web Technologies, Object-Oriented Programming, Database Systems, Computer Networks.

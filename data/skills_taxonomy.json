@@ -1,0 +1,36 @@
+{
+  "programming_languages": [
+    "python", "java", "c++", "c", "c#", "javascript", "typescript", "ruby", "php", "swift",
+    "kotlin", "go", "golang", "rust", "r", "scala", "dart", "shell", "bash", "perl", "sql"
+  ],
+  "machine_learning_and_ai": [
+    "machine learning", "deep learning", "nlp", "natural language processing", "computer vision",
+    "tensorflow", "pytorch", "keras", "scikit-learn", "sklearn", "spacy", "nltk", "huggingface",
+    "transformers", "bert", "gpt", "llm", "large language models", "opencv", "xgboost", "lightgbm",
+    "catboost", "pandas", "numpy", "scipy", "data science", "neural networks", "cnn", "rnn", "lstm",
+    "reinforcement learning", "generative ai", "langchain", "llamaindex", "rag", "retrieval augmented generation"
+  ],
+  "web_development": [
+    "html", "html5", "css", "css3", "sass", "bootstrap", "tailwind", "react", "react.js",
+    "angular", "vue", "vue.js", "next.js", "node.js", "express", "express.js", "django",
+    "flask", "fastapi", "spring boot", "asp.net", "laravel", "ruby on rails", "graphql",
+    "rest", "rest api", "restful", "web sockets", "json", "xml"
+  ],
+  "cloud_and_devops": [
+    "aws", "amazon web services", "azure", "google cloud", "gcp", "docker", "kubernetes",
+    "ci/cd", "jenkins", "gitlab ci", "github actions", "terraform", "ansible", "linux", "unix",
+    "nginx", "apache", "prometheus", "grafana", "helm", "serverless", "lambda"
+  ],
+  "databases": [
+    "mysql", "postgresql", "postgres", "mongodb", "sqlite", "redis", "elasticsearch",
+    "cassandra", "oracle", "sql server", "dynamodb", "neo4j", "firebase", "supabase"
+  ],
+  "tools_and_methodologies": [
+    "git", "github", "gitlab", "bitbucket", "jira", "agile", "scrum", "kanban", "postman",
+    "swagger", "vscode", "jupyter", "colab", "pytest", "unit testing", "tdd", "microservices"
+  ],
+  "soft_skills": [
+    "communication", "teamwork", "leadership", "problem solving", "critical thinking",
+    "adaptability", "time management", "collaboration", "analytical skills", "creativity"
+  ]
+}

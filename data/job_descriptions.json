@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ds_01",
+    "title": "Data Scientist / NLP Engineer",
+    "category": "Data Science & AI",
+    "experience_level": "Entry to Mid Level",
+    "description": "We are seeking a talented Data Scientist / NLP Engineer to join our AI team. The candidate will design and build machine learning and natural language processing pipelines, extract insights from unstructured text, train deep learning models using PyTorch or TensorFlow, and deploy predictive systems. Proficient knowledge of Python, Pandas, NumPy, Scikit-learn, NLTK, spaCy, and Transformer architectures (BERT, GPT) is required. Experience with SQL, Git, and Docker is highly desirable. Strong analytical thinking and communication skills are required.",
+    "required_skills": [
+      "python", "machine learning", "nlp", "natural language processing", "scikit-learn", "pandas", "numpy", "sql"
+    ],
+    "preferred_skills": [
+      "pytorch", "tensorflow", "transformers", "bert", "spacy", "nltk", "docker", "git"
+    ],
+    "course_recommendations": [
+      {"skill": "nlp", "resource": "Hugging Face NLP Course (Free)", "url": "https://huggingface.co/learn/nlp-course"},
+      {"skill": "pytorch", "resource": "Deep Learning with PyTorch (official tutorials)", "url": "https://pytorch.org/tutorials/"},
+      {"skill": "transformers", "resource": "Stanford CS224N: Natural Language Processing with Deep Learning", "url": "https://web.stanford.edu/class/cs224n/"}
+    ]
+  },
+  {
+    "id": "mle_02",
+    "title": "Machine Learning Engineer",
+    "category": "Data Science & AI",
+    "experience_level": "Mid Level",
+    "description": "Looking for a Machine Learning Engineer responsible for scaling ML models into production. You will work on feature engineering, model training, hyperparameter optimization, and building robust REST APIs for model inference. Must be skilled in Python, Scikit-learn, TensorFlow or PyTorch, Docker, Kubernetes, CI/CD pipelines, and cloud platforms like AWS or GCP. Knowledge of MLOps tools, SQL, and Git is essential.",
+    "required_skills": [
+      "python", "machine learning", "deep learning", "docker", "aws", "sql", "git"
+    ],
+    "preferred_skills": [
+      "kubernetes", "pytorch", "tensorflow", "ci/cd", "rest api", "fastapi", "linux"
+    ],
+    "course_recommendations": [
+      {"skill": "docker", "resource": "Docker for Developers (Docker Docs & Labs)", "url": "https://docs.docker.com/get-started/"},
+      {"skill": "aws", "resource": "AWS Certified Machine Learning - Specialty Prep", "url": "https://aws.amazon.com/training/"},
+      {"skill": "kubernetes", "resource": "Kubernetes Basics (kubernetes.io)", "url": "https://kubernetes.io/docs/tutorials/"}
+    ]
+  },
+  {
+    "id": "fsd_03",
+    "title": "Full Stack Web Developer",
+    "category": "Software Engineering",
+    "experience_level": "Entry to Mid Level",
+    "description": "We are looking for a versatile Full Stack Developer to build and maintain modern web applications. You will work with frontend technologies such as React, HTML5, CSS3, and JavaScript/TypeScript, paired with backend frameworks like Node.js, Express, Django, or FastAPI. Responsibilities include building RESTful APIs, integrating relational databases (PostgreSQL/MySQL) or MongoDB, managing version control with Git, and deploying on AWS or Azure.",
+    "required_skills": [
+      "javascript", "react", "html", "css", "node.js", "sql", "git"
+    ],
+    "preferred_skills": [
+      "typescript", "mongodb", "postgresql", "rest api", "docker", "aws", "tailwind"
+    ],
+    "course_recommendations": [
+      {"skill": "react", "resource": "Official React Documentation & Interactive Tutorials", "url": "https://react.dev/learn"},
+      {"skill": "typescript", "resource": "TypeScript Handbook (microsoft.com)", "url": "https://www.typescriptlang.org/docs/"},
+      {"skill": "node.js", "resource": "Node.js Guides & Express Tutorial (MDN Web Docs)", "url": "https://developer.mozilla.org/"}
+    ]
+  },
+  {
+    "id": "be_04",
+    "title": "Backend Python Developer",
+    "category": "Software Engineering",
+    "experience_level": "Entry to Mid Level",
+    "description": "Seeking an experienced Backend Developer specializing in Python. You will architect high-performance microservices, REST APIs, and database schemas. Core requirements include Python, Django, Flask or FastAPI, PostgreSQL, Redis for caching, Docker, Git, and automated unit testing with PyTest. Familiarity with cloud platforms (AWS/GCP), CI/CD, and asynchronous programming is a plus.",
+    "required_skills": [
+      "python", "django", "fastapi", "postgresql", "rest api", "git"
+    ],
+    "preferred_skills": [
+      "docker", "redis", "linux", "aws", "unit testing", "microservices"
+    ],
+    "course_recommendations": [
+      {"skill": "fastapi", "resource": "FastAPI Official Documentation & Tutorial", "url": "https://fastapi.tiangolo.com/tutorial/"},
+      {"skill": "postgresql", "resource": "PostgreSQL Mastery & Database Design", "url": "https://www.postgresqltutorial.com/"},
+      {"skill": "redis", "resource": "Redis University - In-Memory Caching", "url": "https://university.redis.com/"}
+    ]
+  },
+  {
+    "id": "fe_05",
+    "title": "Frontend React Developer",
+    "category": "Software Engineering",
+    "experience_level": "Entry Level",
+    "description": "Join our frontend engineering team to craft delightful user interfaces. You will develop modern single-page applications using React, JavaScript (ES6+), TypeScript, HTML5, CSS3, and Tailwind CSS. You will integrate REST APIs, ensure responsive cross-browser compatibility, and collaborate with UX designers. Experience with Git, Redux/Zustand, and testing frameworks (Jest) is appreciated.",
+    "required_skills": [
+      "javascript", "react", "html", "css", "git"
+    ],
+    "preferred_skills": [
+      "typescript", "tailwind", "next.js", "rest api", "unit testing", "figma"
+    ],
+    "course_recommendations": [
+      {"skill": "tailwind", "resource": "Tailwind CSS Official Documentation", "url": "https://tailwindcss.com/docs"},
+      {"skill": "next.js", "resource": "Next.js App Router Foundations", "url": "https://nextjs.org/learn"},
+      {"skill": "typescript", "resource": "Execute Program: TypeScript Track", "url": "https://www.executeprogram.com/"}
+    ]
+  },
+  {
+    "id": "devops_06",
+    "title": "Cloud & DevOps Engineer",
+    "category": "Cloud & Infrastructure",
+    "experience_level": "Mid Level",
+    "description": "We are hiring a Cloud & DevOps Engineer to automate and streamline operations and deployment processes. Responsibilities include building CI/CD pipelines (Jenkins, GitHub Actions), managing container orchestration with Kubernetes and Docker, managing cloud infrastructure on AWS or Azure using Terraform, and monitoring system health using Prometheus and Grafana. Strong Linux scripting and networking knowledge required.",
+    "required_skills": [
+      "linux", "docker", "kubernetes", "aws", "ci/cd", "git"
+    ],
+    "preferred_skills": [
+      "terraform", "ansible", "jenkins", "prometheus", "grafana", "python", "bash"
+    ],
+    "course_recommendations": [
+      {"skill": "terraform", "resource": "HashiCorp Certified Terraform Associate Tutorials", "url": "https://developer.hashicorp.com/terraform/tutorials"},
+      {"skill": "kubernetes", "resource": "Certified Kubernetes Administrator (CKA) Training", "url": "https://www.cncf.io/certification/cka/"},
+      {"skill": "linux", "resource": "Linux Journey (Free Linux guide)", "url": "https://linuxjourney.com/"}
+    ]
+  }
+]

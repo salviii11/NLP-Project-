@@ -1,0 +1,38 @@
+ALEX JOHNSON
+Email: alex.johnson@email.com | Phone: +1-555-019-2834 | LinkedIn: linkedin.com/in/alexjohnson-ai
+Location: San Francisco, CA | GitHub: github.com/alexjohnson-nlp
+
+PROFESSIONAL SUMMARY
+Results-driven Data Scientist with over 3 years of experience in Natural Language Processing (NLP), predictive modeling, and applied Machine Learning. Adept at extracting actionable insights from unstructured multi-modal text, developing state-of-the-art transformer pipelines (BERT, GPT), and deploying production REST APIs using FastAPI and Docker. Passionate about solving complex real-world challenges through statistical modeling and automated data pipelines.
+
+TECHNICAL SKILLS
+• Programming Languages: Python, SQL, C++, Bash
+• Machine Learning & AI: Machine Learning, Natural Language Processing (NLP), Deep Learning, Scikit-learn, PyTorch, TensorFlow, Keras, HuggingFace, BERT, Transformers, LLM, OpenCV
+• Data Processing & Analysis: Pandas, NumPy, Scipy, Data Science, Matplotlib, Seaborn
+• Tools & Cloud: Git, GitHub, Docker, AWS (S3, EC2), Linux, Jupyter Notebook, Postman
+• Databases: PostgreSQL, MySQL, MongoDB
+
+PROFESSIONAL EXPERIENCE
+Data Scientist | Nexa AI Solutions, San Jose, CA
+July 2023 – Present
+• Designed and developed an end-to-end NLP information extraction pipeline using spaCy and BERT, reducing manual document review time by 65%.
+• Trained and fine-tuned transformer models for sentiment analysis and multi-class text classification across 500,000+ customer reviews with an F1-score of 0.92.
+• Containerized machine learning microservices with Docker and deployed scalable REST endpoints on AWS EC2 with FastAPI and NGINX.
+• Collaborated with cross-functional engineering teams using Git, Jira, and Agile methodologies.
+
+Junior ML Engineer | DataPulse Analytics, Austin, TX
+August 2021 – June 2023
+• Built feature engineering and data preprocessing pipelines in Python using Pandas and NumPy for tabular and unstructured text datasets.
+• Implemented TF-IDF and Cosine Similarity recommendation algorithms to match prospective candidates with relevant job openings.
+• Automated database ETL queries using SQL and PostgreSQL, improving query response speeds by 30%.
+• Conducted comprehensive unit testing with PyTest to maintain 95% code coverage.
+
+EDUCATION
+Bachelor of Science in Computer Science & Engineering
+University of California, Berkeley (2017 – 2021)
+• Relevant Coursework: Natural Language Processing, Machine Learning, Data Structures & Algorithms, Database Management Systems, Linear Algebra, Probability & Statistics.
+
+CERTIFICATIONS
+• DeepLearning.AI Natural Language Processing Specialization (Coursera)
+• AWS Certified Cloud Practitioner
+• Stanford Machine Learning by Andrew Ng
